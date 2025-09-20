@@ -1,0 +1,27 @@
+[
+  {
+    "id": "d1",
+    "title": "FastAPI for Production",
+    "text": "How to build and deploy FastAPI services with Docker, logging, and testing."
+  },
+  {
+    "id": "d2",
+    "title": "Reranking with Cross-Encoders",
+    "text": "Use a cross-encoder to rerank BM25 or vector search candidates to boost nDCG."
+  },
+  {
+    "id": "d3",
+    "title": "LightGBM Tips",
+    "text": "Feature engineering, categorical handling, and tuning tricks for tabular models."
+  },
+  {
+    "id": "d4",
+    "title": "Temporal Forecasting Basics",
+    "text": "ETS, Prophet and gradient-boosted trees for forecasting with seasonality shifts."
+  },
+  {
+    "id": "d5",
+    "title": "Conformal Prediction 101",
+    "text": "Construct prediction intervals and calibrated thresholds using conformal methods."
+  }
+]
